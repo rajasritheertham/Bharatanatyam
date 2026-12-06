@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bharatanatyam — The Living Sculpture of Sacred Rhythm</title>
+  <meta name="description" content="An interactive cultural and educational showcase exploring Bharatanatyam: origins in the Natyashastra, Nritta-Nritya-Natya, Navarasas, Hasta Mudras, Adavus, Adi Tala, and the Margam repertoire." />
+  <meta name="author" content="Rajasri T" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Decorative Top Mandala Border -->
+  <div class="temple-trim" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Bharatanatyam Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="30" height="30" fill="none">
+            <circle cx="18" cy="18" r="16" stroke="currentColor" stroke-width="1.3" />
+            <path d="M18 5C21 11 21 15 18 18C15 15 15 11 18 5Z" fill="currentColor" opacity="0.85" />
+            <path d="M18 31C21 25 21 21 18 18C15 21 15 25 18 31Z" fill="currentColor" opacity="0.85" />
+            <path d="M5 18C11 15 15 15 18 18C15 21 11 21 5 18Z" fill="currentColor" opacity="0.65" />
+            <path d="M31 18C25 15 21 15 18 18C21 21 25 21 31 18Z" fill="currentColor" opacity="0.65" />
+            <circle cx="18" cy="18" r="2.6" fill="#FAF5EB" stroke="currentColor" stroke-width="1.2" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">Bharatanatyam</span>
+          <span class="brand-sub">Natya Shastra Tradition</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Main sections">
+        <a href="#origins">Origins</a>
+        <a href="#pillars">Three Pillars</a>
+        <a href="#navarasa">Navarasa</a>
+        <a href="#mudras">Hastas</a>
+        <a href="#adavus">Adavus &amp; Tala</a>
+        <a href="#margam">Margam</a>
+        <a href="#attire">Music &amp; Attire</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Classical Indian Dance • Tamil Nadu</p>
+          <h1 id="heroTitle" class="hero-title">
+            Bharatanatyam
+            <span class="hero-subtitle">The Living Sculpture of Sacred Rhythm</span>
+          </h1>
+          <blockquote class="hero-shloka">
+            <p class="shloka-sanskrit">“Yato hasta tato drishti, yato drishti tato manah,<br />Yato manah tato bhava, yato bhava tato rasah.”</p>
+            <footer>— <em>Abhinaya Darpana</em> · Where the hand goes, the eyes follow; where the eyes go, the mind follows; where the mind goes, emotion arises; where emotion arises, aesthetic bliss is born.</footer>
+          </blockquote>
+          <p class="hero-lead">
+            Rooted in over two millennia of Tamil temple heritage and Sanskrit dramaturgy, Bharatanatyam unites geometric precision, rhythmic footwork, and poetic storytelling into a single living art form.
+          </p>
+          <div class="hero-actions">
+            <a href="#mudras" class="btn btn-gold">Explore Hasta Mudras</a>
+            <a href="#adavus" class="btn btn-outline">Play Adi Tala Rhythm</a>
+          </div>
+          <dl class="hero-metrics">
+            <div>
+              <dt>Origin Text</dt>
+              <dd>Natyashastra</dd>
+            </div>
+            <div>
+              <dt>Core Stance</dt>
+              <dd>Aramandi</dd>
+            </div>
+            <div>
+              <dt>Hand Gestures</dt>
+              <dd>28 + 24 Hastas</dd>
+            </div>
+            <div>
+              <dt>Recital Arc</dt>
+              <dd>7-Part Margam</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-visual">
+          <div class="arch-frame">
+            <img
+              src="assets/hero-bharatanatyam.jpg"
+              alt="Classical Bharatanatyam dancer in Aramandi posture wearing crimson and gold Kanjeevaram silk"
+              id="heroArtwork"
+            />
+          </div>
+          <figcaption class="visual-caption">
+            <span class="caption-badge">Aramandi</span>
+            <span>The foundational half-seated diamond stance anchoring grace and balance</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Origins & Etymology -->
+    <section class="section section-sandal" id="origins" aria-labelledby="originsTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">I. Sacred Lineage</p>
+          <h2 id="originsTitle" class="section-title">Origins, Etymology &amp; Temple Heritage</h2>
+          <p class="section-desc">
+            Every movement in Bharatanatyam echoes the stone sculptures of South Indian temples and the philosophical framework of ancient treatise literature.
+          </p>
+        </div>
+
+        <!-- BHA-RA-TA Etymology Cards -->
+        <div class="etymology-grid" role="list" aria-label="Etymology of Bharata">
+          <article class="etymology-card" role="listitem">
+            <span class="syllable">BHA</span>
+            <h3>Bhava · Emotion</h3>
+            <p>Internal feeling, mood, and dramatic expression conveyed through the eyes (<em>drishti</em>), eyebrows, and facial nuance.</p>
+          </article>
+          <article class="etymology-card" role="listitem">
+            <span class="syllable">RA</span>
+            <h3>Raga · Melody</h3>
+            <p>The Carnatic melodic framework—ascending and descending tonal scales that color the emotional landscape of the piece.</p>
+          </article>
+          <article class="etymology-card" role="listitem">
+            <span class="syllable">TA</span>
+            <h3>Tala · Rhythm</h3>
+            <p>Cyclical time measures executed through crisp footwork, <em>solkattu</em> syllables, and resonant ankle bells (<em>salangai</em>).</p>
+          </article>
+          <article class="etymology-card etymology-accent" role="listitem">
+            <span class="syllable">NATYAM</span>
+            <h3>Dramatic Art</h3>
+            <p>Combined with <em>Natyam</em> (theatre and storytelling), the art honors Sage Bharata Muni, author of the <em>Natyashastra</em>.</p>
+          </article>
+        </div>
+
+        <!-- Historical Timeline -->
+        <div class="timeline" aria-label="Historical evolution of Bharatanatyam">
+          <div class="timeline-item">
+            <span class="timeline-era">c. 200 BCE – 200 CE</span>
+            <div class="timeline-body">
+              <h3>The Natyashastra &amp; Abhinaya Darpana</h3>
+              <p>Sage Bharata Muni composes the <em>Natyashastra</em>—revered as the Fifth Veda—codifying posture, 108 <em>karanas</em>, and aesthetic theory (<em>Rasa</em>). Later, Nandikeshvara’s <em>Abhinaya Darpana</em> refines gestures and head/eye movements.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-era">9th – 13th Century</span>
+            <div class="timeline-body">
+              <h3>Chola Temples &amp; Sadir Attam</h3>
+              <p>Under the Chola dynasty, sculptures at Thanjavur’s Brihadeeswarar Temple and Chidambaram’s Nataraja Temple immortalize classical dance poses in granite while <em>Sadir</em> flourishes in temple rituals and royal courts.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-era">Early 19th Century</span>
+            <div class="timeline-body">
+              <h3>The Tanjore Quartet</h3>
+              <p>Four gifted brothers—Chinnayya, Ponnayya, Sivanandam, and Vadivelu—in the court of King Serfoji II organize the systematic <em>Adavu</em> training vocabulary and the classical <em>Margam</em> concert sequence still performed today.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-era">20th-Century Revival</span>
+            <div class="timeline-body">
+              <h3>Renaissance as Bharatanatyam</h3>
+              <p>Pioneers including Rukmini Devi Arundale (founder of Kalakshetra), T. Balasaraswati, and E. Krishna Iyer revitalize and rename the art <em>Bharatanatyam</em>, bringing it onto global concert stages.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Three Pillars -->
+    <section class="section" id="pillars" aria-labelledby="pillarsTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">II. Structural Foundation</p>
+          <h2 id="pillarsTitle" class="section-title">The Three Pillars of Movement</h2>
+          <p class="section-desc">
+            A Bharatanatyam recital weaves together pure geometric abstraction, poetic expression, and dramatic character portrayal.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-header">
+              <span class="pillar-num">01</span>
+              <span class="pillar-tag">Pure Dance</span>
+            </div>
+            <h3>Nritta</h3>
+            <p class="pillar-essence">Rhythm, geometry, and visual sculpture in motion without narrative meaning.</p>
+            <ul class="pillar-list">
+              <li>Built from foundational <strong>Adavus</strong> (units of posture, footwork, and arm paths).</li>
+              <li>Emphasizes symmetry, triangular alignments, and the <em>Aramandi</em> half-seated stance.</li>
+              <li>Showcased in <em>Alarippu</em>, <em>Jatiswaram</em>, and rhythmic <em>Korvais</em> (cadences).</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card pillar-featured">
+            <div class="pillar-header">
+              <span class="pillar-num">02</span>
+              <span class="pillar-tag">Expressive Dance</span>
+            </div>
+            <h3>Nritya</h3>
+            <p class="pillar-essence">Interpretive dance that conveys lyrics, emotion, and spiritual longing.</p>
+            <ul class="pillar-list">
+              <li>Powered by <strong>Abhinaya</strong>—the art of leading the audience toward emotional resonance.</li>
+              <li>Unites codified <em>Hasta Mudras</em> (hand gestures) with subtle eye and facial expressions.</li>
+              <li>Central to <em>Shabdam</em>, <em>Varnam</em>, and soulful <em>Padams</em>.</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-header">
+              <span class="pillar-num">03</span>
+              <span class="pillar-tag">Dramatic Narrative</span>
+            </div>
+            <h3>Natya</h3>
+            <p class="pillar-essence">Storytelling and theatrical characterization through solo transformation.</p>
+            <ul class="pillar-list">
+              <li>A single dancer fluidly shifts between deities, heroines (<em>Nayika</em>), sages, and nature.</li>
+              <li>Draws on episodes from the <em>Ramayana</em>, <em>Mahabharata</em>, and Tamil Bhakti poetry.</li>
+              <li>Integrates <em>Angika</em> (body), <em>Vachika</em> (song), <em>Aharya</em> (costume), and <em>Sattvika</em> (inner feeling).</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navarasa Interactive Explorer -->
+    <section class="section section-temple" id="navarasa" aria-labelledby="navarasaTitle">
+      <div class="container">
+        <div class="section-head section-head-light">
+          <p class="section-kicker">III. Aesthetic Theory</p>
+          <h2 id="navarasaTitle" class="section-title">Navarasa · The Nine Emotional Essences</h2>
+          <p class="section-desc">
+            Select any Rasa below to explore how classical dancers channel universal human emotions through gaze, posture, and color symbolism.
+          </p>
+        </div>
+
+        <div class="navarasa-layout">
+          <div class="rasa-selector" id="rasaSelector" role="tablist" aria-label="Nine Rasas">
+            <!-- Populated by script.js -->
+          </div>
+          <div class="rasa-stage" id="rasaStage" role="tabpanel" aria-live="polite">
+            <!-- Populated by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hasta Mudras Explorer -->
+    <section class="section" id="mudras" aria-labelledby="mudrasTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">IV. Language of the Hands</p>
+          <h2 id="mudrasTitle" class="section-title">Hasta Mudras · Gesture Vocabulary</h2>
+          <p class="section-desc">
+            Like a living visual alphabet, codified <em>Asamyuta</em> (single-hand) and <em>Samyuta</em> (double-hand) gestures depict flowers, rivers, deities, animals, and abstract philosophy.
+          </p>
+        </div>
+
+        <div class="mudra-controls">
+          <div class="filter-pills" role="group" aria-label="Filter mudras by category">
+            <button type="button" class="pill-btn active" data-mudra-filter="all">All Featured (16)</button>
+            <button type="button" class="pill-btn" data-mudra-filter="asamyuta">Asamyuta · Single Hand</button>
+            <button type="button" class="pill-btn" data-mudra-filter="samyuta">Samyuta · Double Hand</button>
+          </div>
+          <label class="mudra-search-wrap">
+            <span class="sr-only">Search mudras by name or meaning</span>
+            <input type="search" id="mudraSearch" placeholder="Search mudra or meaning (e.g., lotus, peacock, blessing)…" autocomplete="off" />
+          </label>
+        </div>
+
+        <div class="mudra-workspace">
+          <div class="mudra-grid" id="mudraGrid" aria-live="polite">
+            <!-- Populated by script.js -->
+          </div>
+
+          <aside class="mudra-inspector" id="mudraInspector" aria-label="Selected mudra details">
+            <!-- Populated by script.js -->
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Adavus & Interactive Adi Tala Studio -->
+    <section class="section section-sandal" id="adavus" aria-labelledby="adavusTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">V. Geometry &amp; Rhythm</p>
+          <h2 id="adavusTitle" class="section-title">Adavus &amp; Interactive Adi Tala Studio</h2>
+          <p class="section-desc">
+            Students master families of rhythmic steps (<em>Adavus</em>) anchored in <strong>Tala</strong> (time cycles). Try the interactive 8-beat <em>Adi Tala</em> visualizer below to hear the wooden <em>Thattukazhi</em> cadence.
+          </p>
+        </div>
+
+        <div class="rhythm-grid">
+          <!-- Interactive Adi Tala Metronome -->
+          <div class="tala-studio">
+            <div class="tala-header">
+              <div>
+                <span class="tala-badge">Chatushra Jati Adi Tala · 8 Beats</span>
+                <h3>Interactive Solkattu &amp; Tala Cycle</h3>
+              </div>
+              <div class="tala-actions">
+                <button type="button" id="talaToggleBtn" class="btn btn-gold">
+                  <span id="talaBtnIcon" aria-hidden="true">▶</span>
+                  <span id="talaBtnText">Play Tala</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="tala-structure-note">
+              <span><strong>Laghu</strong> (Clap + 3 finger counts: Beats 1–4)</span>
+              <span><strong>Dhrutam I</strong> (Clap + Wave: Beats 5–6)</span>
+              <span><strong>Dhrutam II</strong> (Clap + Wave: Beats 7–8)</span>
+            </div>
+
+            <div class="beat-grid" id="beatGrid" aria-label="8 beats of Adi Tala">
+              <!-- Populated by script.js -->
+            </div>
+
+            <div class="tala-controls">
+              <div class="control-group">
+                <span class="control-label">Speed (<em>Kala</em>):</span>
+                <div class="tempo-pills" role="group" aria-label="Select tempo">
+                  <button type="button" class="tempo-btn" data-bpm="66" data-label="Vilamba (Slow)">1st · Vilamba</button>
+                  <button type="button" class="tempo-btn active" data-bpm="104" data-label="Madhya (Medium)">2nd · Madhya</button>
+                  <button type="button" class="tempo-btn" data-bpm="148" data-label="Druta (Fast)">3rd · Druta</button>
+                </div>
+              </div>
+              <div class="control-group">
+                <label class="control-label" for="solkattuSelect">Solkattu Pattern:</label>
+                <select id="solkattuSelect" class="solkattu-select">
+                  <option value="adi">Chatushra Nadai (Ta Ka Dhi Mi · Ta Ka Jho Nu)</option>
+                  <option value="tatta">Tatta Adavu (Tai Ya Tai Hi · Tai Ya Tai Hi)</option>
+                  <option value="korvai">Teermanam Cadence (Tha Dhi Gi Na Tom · Tha Dhi)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Adavu Families -->
+          <div class="adavu-families">
+            <h3>Core Adavu Families</h3>
+            <div class="adavu-list" id="adavuList">
+              <article class="adavu-card">
+                <div class="adavu-top">
+                  <h4>Tatta Adavu</h4>
+                  <span>“Tai Ya Tai Hi”</span>
+                </div>
+                <p>Foundational flat-foot stamping in <em>Aramandi</em>, building rhythmic precision, posture alignment, and core stamina.</p>
+              </article>
+              <article class="adavu-card">
+                <div class="adavu-top">
+                  <h4>Natta Adavu</h4>
+                  <span>“Tai Yum Tat Ta”</span>
+                </div>
+                <p>Stretching one leg to strike the heel sideways while opening the arms horizontally—introducing spatial extension.</p>
+              </article>
+              <article class="adavu-card">
+                <div class="adavu-top">
+                  <h4>Visharu / Paraval Adavu</h4>
+                  <span>“Ta Tai Tai Ta”</span>
+                </div>
+                <p>Sweeping, circular arm trajectories paired with heel-toe steps that trace graceful arcs around the torso.</p>
+              </article>
+              <article class="adavu-card">
+                <div class="adavu-top">
+                  <h4>Tatti Metti</h4>
+                  <span>“Tai Ha Tai Hi”</span>
+                </div>
+                <p>Alternating flat stamps (<em>Tatti</em>) with toe-ball strikes and heel drops (<em>Metti</em>) for crisp syncopation.</p>
+              </article>
+              <article class="adavu-card">
+                <div class="adavu-top">
+                  <h4>Mandi &amp; Sarikal</h4>
+                  <span>“Tha Dhi Gi Na Tom”</span>
+                </div>
+                <p>Full-seated knee drops (<em>Mandi</em>) and gliding side-steps (<em>Sarikal</em>) that add dynamic elevation shifts.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Margam Concert Architecture -->
+    <section class="section" id="margam" aria-labelledby="margamTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">VI. The Recital Path</p>
+          <h2 id="margamTitle" class="section-title">The Margam · Traditional 7-Stage Repertoire</h2>
+          <p class="section-desc">
+            <em>Margam</em> means “the path.” Codified by the Tanjore Quartet, a traditional recital guides both dancer and audience from quiet invocation to emotional depth and radiant rhythmic climax.
+          </p>
+        </div>
+
+        <div class="margam-container">
+          <ol class="margam-steps" id="margamSteps" aria-label="Stages of the Margam">
+            <!-- Populated by script.js -->
+          </ol>
+          <div class="margam-detail" id="margamDetail" aria-live="polite">
+            <!-- Populated by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Music, Ensemble & Attire -->
+    <section class="section section-sandal" id="attire" aria-labelledby="attireTitle">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">VII. Sound &amp; Visual Splendor</p>
+          <h2 id="attireTitle" class="section-title">Carnatic Melam &amp; Traditional Aharya</h2>
+          <p class="section-desc">
+            Bharatanatyam comes alive through an intimate dialogue between live Carnatic musicians and the sacred geometry of temple-inspired costume.
+          </p>
+        </div>
+
+        <div class="attire-showcase">
+          <figure class="attire-figure">
+            <img
+              src="assets/carnatic-ensemble.jpg"
+              alt="Traditional Bharatanatyam instruments including brass Nattuvangam cymbals, Mridangam, bamboo flute, ankle bells, and jasmine flowers"
+            />
+            <figcaption>
+              The acoustic heartbeat of Bharatanatyam: Nattuvangam cymbals, Mridangam, Carnatic flute, Salangai ankle bells, and fresh jasmine.
+            </figcaption>
+          </figure>
+
+          <div class="attire-columns">
+            <div class="info-panel">
+              <h3>The Musical Ensemble (<em>Melam</em>)</h3>
+              <dl class="detail-list">
+                <div>
+                  <dt>Nattuvangam (Cymbals)</dt>
+                  <dd>Played by the <em>Nattuvanar</em> (conductor), brass cymbals paired with rhythmic vocal syllables guide every cadence and tempo shift.</dd>
+                </div>
+                <div>
+                  <dt>Carnatic Vocalist</dt>
+                  <dd>Sings Tamil, Sanskrit, and Telugu compositions in classical <em>Ragas</em>, shaping the dancer’s emotional <em>Abhinaya</em>.</dd>
+                </div>
+                <div>
+                  <dt>Mridangam</dt>
+                  <dd>Double-headed barrel drum echoing the dancer’s footwork and elevating complex rhythmic <em>Korvais</em>.</dd>
+                </div>
+                <div>
+                  <dt>Flute, Violin &amp; Veena</dt>
+                  <dd>Melodic instruments weaving lyrical phrasing between rhythmic passages.</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="info-panel">
+              <h3>Costume &amp; Adornment (<em>Aharya</em>)</h3>
+              <dl class="detail-list">
+                <div>
+                  <dt>Kanjeevaram Silk &amp; Fan Pleats</dt>
+                  <dd>Tailored silk costume featuring stitched accordion pleats (<em>visiri</em>) that bloom dramatically when the dancer bends into <em>Aramandi</em>.</dd>
+                </div>
+                <div>
+                  <dt>Salangai / Ghungroo</dt>
+                  <dd>Strands of brass ankle bells tied over cushioned leather straps, transforming every stamp into pitched percussion.</dd>
+                </div>
+                <div>
+                  <dt>Temple Jewellery (<em>Kempu</em>)</dt>
+                  <dd>Gold ornaments studded with crimson cabochon stones, including the sun-and-moon headpieces (<em>Surya</em> &amp; <em>Chandra</em>) and waist belt (<em>Oddiyanam</em>).</dd>
+                </div>
+                <div>
+                  <dt>Alta &amp; Jasmine (<em>Gajra</em>)</dt>
+                  <dd>Red dye highlights fingertips and feet to clarify <em>Mudras</em> from afar, crowned by fragrant jasmine garlands.</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-verse">
+        <p class="footer-sanskrit">“Angikam bhuvanam yasya, vachikam sarva vangmayam, aharyam chandra taradi, tam numah sattvikam Shivam.”</p>
+        <p class="footer-translation">We bow to the benevolent Lord Shiva, whose body is the entire universe, whose speech is all language, and whose ornaments are the moon and the stars.</p>
+      </div>
+      <div class="footer-owner">
+        <span class="owner-kicker">Curated &amp; Presented By</span>
+        <p class="owner-name">Rajasri T</p>
+        <p class="owner-note">A personal tribute to the sacred rhythm, geometry, and storytelling of Bharatanatyam.</p>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Rajasri T · Bharatanatyam Cultural &amp; Educational Showcase</p>
+        <a href="#top" class="back-to-top">Return to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
